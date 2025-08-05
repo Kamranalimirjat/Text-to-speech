@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text to Speech App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🗣️ Text to Speech</h1>
+    <textarea id="text-input" placeholder="Type your text here..."></textarea>
+
+    <div class="controls">
+      <label for="voice-select">Voice:</label>
+      <select id="voice-select"></select>
+
+      <label for="rate">Rate:</label>
+      <input type="range" id="rate" min="0.5" max="2" value="1" step="0.1">
+
+      <label for="pitch">Pitch:</label>
+      <input type="range" id="pitch" min="0" max="2" value="1" step="0.1">
+    </div>
+
+    <button id="speak-btn">🔊 Speak</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
